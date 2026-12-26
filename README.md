@@ -20,7 +20,10 @@ This project focuses on visualizing the impact of Artificial Intelligence on job
 - Matplotlib
 - Seaborn
 - Google Colab
+## Interactive Dashboards
 
+- Tableau
+- 
 ## Dataset
 
 AI Impact on Jobs 2030 (CSV Dataset)
