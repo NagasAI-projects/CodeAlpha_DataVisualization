@@ -22,7 +22,8 @@ This project focuses on visualizing the impact of Artificial Intelligence on job
 - Google Colab
 ## Interactive Dashboards
 
-- Tableau
+- Tableau:
+- https://public.tableau.com/authoring/AI_Impact_on_Jobs_2030_/AIImpactonJobs2030InteractiveDashboard#1
 ## Dataset
 
 AI Impact on Jobs 2030 (CSV Dataset)
