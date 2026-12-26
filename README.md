@@ -23,7 +23,6 @@ This project focuses on visualizing the impact of Artificial Intelligence on job
 ## Interactive Dashboards
 
 - Tableau
-- 
 ## Dataset
 
 AI Impact on Jobs 2030 (CSV Dataset)
